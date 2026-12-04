@@ -1,9 +1,9 @@
 ---
-name: founder-network
+name: portfolio-requests
 description: Answer the requests in portfolio founders' update emails, such as an introduction to a potential customer or help recruiting for a role. The user forwards each update to your mailbox; you add it to the database, scan it for requests, search the user's LinkedIn network and other data for an answer, and email the answer to the user. Requests you cannot complete go on the user's task list. Use when a forwarded founder update arrives.
 ---
 
-# Founder Network
+# Portfolio Requests
 
 Founder update emails often contain a request, such as an introduction to a potential customer or help recruiting for a role. Attempt every one. Email each answer to the user, who reviews it and forwards it to the founder.
 

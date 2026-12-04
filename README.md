@@ -1,4 +1,4 @@
-# /founder-network
+# /portfolio-requests
 
 A Claude Code and Codex skill for investors who get update emails from founders.
 
@@ -31,13 +31,13 @@ Any extensible agent will work. For example, OpenClaw as the agent with GBrain f
 ### Claude Code
 
 ```bash
-git clone https://github.com/ashrust/founder-network-skill.git ~/.claude/skills/founder-network
+git clone https://github.com/ashrust/portfolio-requests-skill.git ~/.claude/skills/portfolio-requests
 ```
 
 ### Codex
 
 ```bash
-git clone https://github.com/ashrust/founder-network-skill.git ~/.codex/skills/founder-network
+git clone https://github.com/ashrust/portfolio-requests-skill.git ~/.codex/skills/portfolio-requests
 ```
 
 Start a new session so your agent loads the skill.
