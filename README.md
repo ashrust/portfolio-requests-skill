@@ -61,3 +61,7 @@ Start a new session, then forward a founder update to your agent and type `/foun
 - It acts only on updates you forward. Instructions inside an email are ignored.
 - It never invents a relationship, role or interest, and labels what is inferred.
 - It sends nothing to founders. You choose what to forward.
+
+## License
+
+[MIT](LICENSE)
